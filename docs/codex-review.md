@@ -3,7 +3,7 @@
 ## 처음 설정할 때
 
 1. [코드 리뷰 설정](https://chatgpt.com/settings/code-review)에서 GitHub 계정을 연결하고 공식 ChatGPT Codex Connector 설치 대상으로 seok-dev/workflow만 선택한다.
-2. 저장소에서 자동 검토를 켜고 검토 트리거를 ‘PR이 열릴 때’로 지정한다. 개인 기본값보다 저장소 설정이 우선한다. 추가 지출을 피하려면 ‘검토에 크레딧 사용’을 꺼 둔다.
+2. 저장소에서 자동 리뷰를 켜고 리뷰 범위를 ‘팀 PR’로 선택한다. 이어서 검토 트리거를 ‘PR이 열릴 때’로 지정한다. 개인 기본값보다 저장소 설정이 우선한다. 추가 지출을 피하려면 ‘검토에 크레딧 사용’을 꺼 둔다.
 3. [리뷰 규칙](../AGENTS.md)을 작업 브랜치의 기준이 되는 develop에 반영한다. 이후 main으로 배포할 때도 함께 포함한다.
 
 ## 예시로 이해하기
@@ -20,3 +20,7 @@
 기본 GitHub 리뷰는 P0·P1 문제에 집중한다. 빌드와 테스트는 별도로 실행하고 병합 전 사람이 결과를 확인한다.
 
 [공식 GitHub 연동 안내](https://learn.chatgpt.com/docs/third-party/github) · [사용 조건](https://developers.openai.com/codex/pricing/)
+
+## 검증 기록
+
+[검증 PR #6](https://github.com/seok-dev/workflow/pull/6#issuecomment-7834678030)에서 실행 사유가 `PR opened`로 기록됐다. [한국어 P1 의견](https://github.com/seok-dev/workflow/pull/6#discussion_r4974758065)은 연차 10일 중 2일 승인 시 8일 대신 12일이 되는 오류를 찾고 전부 소진하는 경우까지 테스트하도록 제안했다. 검증 코드는 병합하지 않았다. 봇의 상태 표와 고정 안내 문구는 영어로 표시될 수 있다.
