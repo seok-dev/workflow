@@ -7,9 +7,9 @@
 | 도메인 | 식별자 | 파일 | 범위 |
 |---|---|---|---|
 | 인증 및 인가 | AUTH | [auth.md](auth.md) | 로그인, 비밀번호, 세션, 접근 제어 |
-| 사원 관리 | EMP | employee.md | 등록, 인사 변경, 퇴사 |
-| 부서 관리 | DEPT | department.md | 부서 계층과 비활성화 |
-| 조직도 | ORG | organization.md | 부서 탐색과 사원 검색 |
+| 사원 관리 | EMP | [employee.md](employee.md) | 등록, 인사 변경, 퇴사 |
+| 부서 관리 | DEPT | [department.md](department.md) | 부서 계층과 비활성화 |
+| 조직도 | ORG | [organization.md](organization.md) | 부서 탐색과 사원 검색 |
 | 전자결재 | APR | approval.md | 상신, 승인, 회수, 반려 |
 | 연차 관리 | LEV | leave.md | 부여, 예약, 차감, 복구 |
 | 공지사항 | NTC | notice.md | 공개 범위와 첨부파일 |
