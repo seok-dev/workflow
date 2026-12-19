@@ -12,10 +12,10 @@
 | 조직도 | ORG | [organization.md](organization.md) | 부서 탐색과 사원 검색 |
 | 전자결재 | APR | [approval.md](approval.md) | 상신, 승인, 회수, 반려 |
 | 연차 관리 | LEV | [leave.md](leave.md) | 부여, 예약, 차감, 복구 |
-| 공지사항 | NTC | notice.md | 공개 범위와 첨부파일 |
-| 대시보드 | DASH | dashboard.md | 개인 현황과 관리자 통계 |
+| 공지사항 | NTC | [notice.md](notice.md) | 공개 범위와 첨부파일 |
+| 대시보드 | DASH | [dashboard.md](dashboard.md) | 개인 현황과 관리자 통계 |
 
-링크가 없는 파일은 작성 예정이다.
+각 문서의 검증 기준은 구현 후 확인할 시나리오다. 구현 전 결정 사항은 확정된 요구사항과 구분한다.
 
 ## 식별자와 작성 원칙
 
