@@ -15,6 +15,8 @@
 | 공지사항 | NTC | [notice.md](notice.md) | 공개 범위와 첨부파일 |
 | 대시보드 | DASH | [dashboard.md](dashboard.md) | 개인 현황과 관리자 통계 |
 
+업무 시간대는 Asia/Seoul로 통일한다. [엔티티 정의서 및 개념 ERD](../database/README.md)에서 데이터 관계와 검증 사례를 확인할 수 있다.
+
 각 문서의 검증 기준은 구현 후 확인할 시나리오다. 구현 전 결정 사항은 확정된 요구사항과 구분한다.
 
 ## 식별자와 작성 원칙
