@@ -4,6 +4,8 @@
 
 [논리 모델](logical-model.md) · [논리 ERD](logical-erd.md) · [제약과 검증 사례](constraints.md)
 
+[물리 ERD](physical-erd.md) · [Oracle 컬럼 정의서](physical-model.md) · [물리 제약](physical-rules.md) · [인덱스 설계와 검증 계획](index-design.md)
+
 ## 설계 범위
 
 사원 한 명이 휴가를 상신하면 결재 문서와 단계가 생기고 해당 연도에 연차가 예약된다. 최종 승인 시 예약이 사용으로 바뀐다. 결재자가 교체되거나 휴가가 취소되더라도 누가 어떤 결정을 했고 잔액이 어떻게 바뀌었는지 추적할 수 있어야 한다.
