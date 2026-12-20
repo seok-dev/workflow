@@ -11,7 +11,7 @@ erDiagram
     DEPARTMENT |o..o{ DEPARTMENT : "상위 부서"
     DEPARTMENT ||..o{ EMPLOYEE : "소속"
     JOB_GRADE ||..o{ EMPLOYEE : "직급"
-    JOB_POSITION |o..o{ EMPLOYEE : "직책 후보"
+    JOB_POSITION |o..o{ EMPLOYEE : "직책 선택"
     EMPLOYEE ||..|| ACCOUNT : "보유"
     EMPLOYEE ||..o{ EMPLOYEE_HISTORY : "인사 발령 대상"
     ACCOUNT ||..o{ AUTH_TOKEN : "발급 대상"
@@ -19,9 +19,9 @@ erDiagram
     EMPLOYEE ||..o{ ADMIN_ACTION_HISTORY : "관리 작업 수행"
 ```
 
-- 재직자는 활성 부서 하나에 속한다. 퇴사 후 마지막 소속을 보존하는 안을 표시했다. 무직책 허용과 미등록 이메일 실패 기록의 계정 선택성은 논리 설계에서 확정한다.
+- 재직자는 활성 부서 하나에 속한다. 퇴사 후 마지막 소속을 보존하는 안을 표시했다. 무직책 사원과 미등록 이메일의 실패 이력을 허용한다.
 - EMPLOYEE_NO_SEQUENCE는 입사 연도별로 번호를 발급하는 독립 카운터다. 사원 행에 대한 직접 FK가 없어 연결선에서 제외했다.
-- 이력의 처리자, 인사 발령 전후 참조 등 보조 관계는 다음 단계에서 구체화한다.
+- 이력의 처리자, 인사 발령 전후 참조 등 보조 관계는 [논리 ERD](logical-erd.md)에서 확인한다.
 
 ## 2. 문서와 결재선
 
