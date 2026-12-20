@@ -1,0 +1,26 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Maven
+target/
+
+# Java
+*.class
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Spring Boot Local Configuration
+application-local.yml
+application-local.properties
+
+# macOS
+.DS_Store

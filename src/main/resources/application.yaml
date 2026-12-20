@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: workflow
+
+  mvc:
+    view:
+      prefix: /WEB-INF/views/
+      suffix: .jsp
