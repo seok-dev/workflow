@@ -1,0 +1,172 @@
+-- ========================================
+-- 1. 사원 및 조직
+-- ========================================
+
+-- 부서 기본키 시퀀스
+CREATE SEQUENCE SEQ_DEPARTMENT
+    START WITH 1
+    INCREMENT BY 1
+    MINVALUE 1
+    MAXVALUE 9223372036854775807
+    NOCYCLE
+    CACHE 20;
+
+-- 직급 기본키 시퀀스
+CREATE SEQUENCE SEQ_JOB_GRADE
+    START WITH 1
+    INCREMENT BY 1
+    MINVALUE 1
+    MAXVALUE 9223372036854775807
+    NOCYCLE
+    CACHE 20;
+
+-- 직책 기본키 시퀀스
+CREATE SEQUENCE SEQ_JOB_POSITION
+    START WITH 1
+    INCREMENT BY 1
+    MINVALUE 1
+    MAXVALUE 9223372036854775807
+    NOCYCLE
+    CACHE 20;
+
+-- 사원 기본키 시퀀스
+CREATE SEQUENCE SEQ_EMPLOYEE
+    START WITH 1
+    INCREMENT BY 1
+    MINVALUE 1
+    MAXVALUE 9223372036854775807
+    NOCYCLE
+    CACHE 20;
+
+-- 사원 인사 이력 기본키 시퀀스
+CREATE SEQUENCE SEQ_EMPLOYEE_HISTORY
+    START WITH 1
+    INCREMENT BY 1
+    MINVALUE 1
+    MAXVALUE 9223372036854775807
+    NOCYCLE
+    CACHE 20;
+
+-- ========================================
+-- 2. 인증 및 계정
+-- ========================================
+
+-- 계정 기본키 시퀀스
+CREATE SEQUENCE SEQ_ACCOUNT
+    START WITH 1
+    INCREMENT BY 1
+    MINVALUE 1
+    MAXVALUE 9223372036854775807
+    NOCYCLE
+    CACHE 20;
+
+-- 인증 토큰 기본키 시퀀스
+CREATE SEQUENCE SEQ_AUTH_TOKEN
+    START WITH 1
+    INCREMENT BY 1
+    MINVALUE 1
+    MAXVALUE 9223372036854775807
+    NOCYCLE
+    CACHE 20;
+
+-- 로그인 이력 기본키 시퀀스
+CREATE SEQUENCE SEQ_LOGIN_HISTORY
+    START WITH 1
+    INCREMENT BY 1
+    MINVALUE 1
+    MAXVALUE 9223372036854775807
+    NOCYCLE
+    CACHE 20;
+
+-- 관리자 작업 이력 기본키 시퀀스
+CREATE SEQUENCE SEQ_ADMIN_ACTION_HISTORY
+    START WITH 1
+    INCREMENT BY 1
+    MINVALUE 1
+    MAXVALUE 9223372036854775807
+    NOCYCLE
+    CACHE 20;
+
+-- ========================================
+-- 3. 전자결재
+-- ========================================
+
+-- 결재 문서 기본키 시퀀스
+CREATE SEQUENCE SEQ_APPROVAL_DOCUMENT
+    START WITH 1
+    INCREMENT BY 1
+    MINVALUE 1
+    MAXVALUE 9223372036854775807
+    NOCYCLE
+    CACHE 20;
+
+-- 결재 단계 기본키 시퀀스
+CREATE SEQUENCE SEQ_APPROVAL_STEP
+    START WITH 1
+    INCREMENT BY 1
+    MINVALUE 1
+    MAXVALUE 9223372036854775807
+    NOCYCLE
+    CACHE 20;
+
+-- 결재 이력 기본키 시퀀스
+CREATE SEQUENCE SEQ_APPROVAL_HISTORY
+    START WITH 1
+    INCREMENT BY 1
+    MINVALUE 1
+    MAXVALUE 9223372036854775807
+    NOCYCLE
+    CACHE 20;
+
+-- ========================================
+-- 4. 연차 관리
+-- ========================================
+
+-- 연차 현황 기본키 시퀀스
+CREATE SEQUENCE SEQ_LEAVE_BALANCE
+    START WITH 1
+    INCREMENT BY 1
+    MINVALUE 1
+    MAXVALUE 9223372036854775807
+    NOCYCLE
+    CACHE 20;
+
+-- 연차 변동 이력 기본키 시퀀스
+CREATE SEQUENCE SEQ_LEAVE_HISTORY
+    START WITH 1
+    INCREMENT BY 1
+    MINVALUE 1
+    MAXVALUE 9223372036854775807
+    NOCYCLE
+    CACHE 20;
+
+-- 연차 시간대 점유 기본키 시퀀스
+CREATE SEQUENCE SEQ_LEAVE_SLOT
+    START WITH 1
+    INCREMENT BY 1
+    MINVALUE 1
+    MAXVALUE 9223372036854775807
+    NOCYCLE
+    CACHE 20;
+
+-- ========================================
+-- 5. 공지사항
+-- ========================================
+
+-- 공지사항 기본키 시퀀스
+CREATE SEQUENCE SEQ_NOTICE
+    START WITH 1
+    INCREMENT BY 1
+    MINVALUE 1
+    MAXVALUE 9223372036854775807
+    NOCYCLE
+    CACHE 20;
+
+-- 공지사항 첨부파일 기본키 시퀀스
+CREATE SEQUENCE SEQ_NOTICE_ATTACHMENT
+    START WITH 1
+    INCREMENT BY 1
+    MINVALUE 1
+    MAXVALUE 9223372036854775807
+    NOCYCLE
+    CACHE 20;
