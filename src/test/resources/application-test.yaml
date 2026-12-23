@@ -1,0 +1,8 @@
+spring:
+  config:
+    import: "optional:file:./.env[.properties]"
+
+  datasource:
+    url: jdbc:oracle:thin:@//127.0.0.1:${ORACLE_PORT:1521}/FREEPDB1
+    username: ${APP_USER}
+    password: ${APP_USER_PASSWORD}
