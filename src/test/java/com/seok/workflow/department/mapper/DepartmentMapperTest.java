@@ -1,7 +1,6 @@
 package com.seok.workflow.department.mapper;
 
 import com.seok.workflow.department.dto.DepartmentResponse;
-import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -27,16 +26,6 @@ class DepartmentMapperTest {
 
     @Autowired
     private JdbcTemplate jdbcTemplate;
-
-    @BeforeEach
-    void hideLocalSampleDepartments() {
-        jdbcTemplate.update("""
-                        UPDATE DEPARTMENT
-                        SET IS_ACTIVE = 'N'
-                        WHERE DEPARTMENT_ID IN (80001, 80002, 80003, 80004)
-                            AND IS_ACTIVE = 'Y'
-                """);
-    }
 
 
     @Test

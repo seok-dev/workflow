@@ -16,7 +16,7 @@ class WorkflowApplicationTests {
 	private JdbcTemplate jdbcTemplate;
 
 	@Test
-	void connectsToWorkflowSchema() {
+	void connectsToWorkflowTestSchema() {
 		String user = jdbcTemplate.queryForObject(
 				"SELECT USER FROM DUAL",
 				String.class
@@ -27,12 +27,12 @@ class WorkflowApplicationTests {
 				String.class
 		);
 
-		assertThat(user).isEqualTo("WORKFLOW");
+		assertThat(user).isEqualTo("WORKFLOW_TEST");
 		assertThat(pdb).isEqualTo("FREEPDB1");
 	}
 
 	@Test
-	void verifiesWorkflowTableCount() {
+	void verifiesWorkflowTestTableCount() {
 		Integer count = jdbcTemplate.queryForObject(
 				"SELECT COUNT(*) FROM USER_TABLES WHERE DROPPED = 'NO'",
 				Integer.class
